@@ -17,3 +17,75 @@ img {
 }
 
 /* Add your styles below */
+:root {
+  --color-background-grey: #1e1e1e;
+  --color-accent-text: #1db954;
+  --color-background-header: #000000;
+  --color-form-background: white;
+  --color-text: #ffffff;
+  --font-family: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--color-background-grey);
+  font-family: var(--font-family);
+}
+
+header {
+  background-color: var(--color-background-header);
+  color: var(--color-text);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#logo {
+  padding: 30px;
+  width: 120px;
+}
+
+h1 {
+  color: var(--color-accent-text);
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav > a {
+  text-decoration: none;
+  color: var(--color-text);
+}
+
+a:hover {
+  color: var(--color-accent-text);
+}
+
+#playlists-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.playlist {
+  background-color: var(--color-background-header);
+  color: var(--color-text);
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  margin: 30px;
+}
+
+.playlist-cover {
+  width: 100px;
+  height: 100px;
+}
+
+footer {
+  color: var(--color-text);
+}
+
+span {
+  color: var(--color-accent-text);
+}
